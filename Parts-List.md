@@ -10,4 +10,5 @@ Including links to ebay sellers
 * USB A socket
 * Micro USB socket
 * 8cm sphere [lamp](https://www.ebay.com.au/itm/Color-Changing-LED-Ball-Baby-Kid-Mood-Lamp-Night-Light-Children-SH-D6W7/252968347729?epid=2166494833&hash=item3ae616a851:g:PBkAAOSwknJX05Qb)
-* case 
+* case
+* RF433 Wall [Switch](https://www.ebay.com.au/itm/433MHz-RF-Wireless-Remote-Control-Switch-Wall-Panel-Transmitter-1-2-3-Button/312276912022?_trkparms=aid%3D555017%26algo%3DPL.CASSINI%26ao%3D1%26asc%3D20180905084756%26meid%3D8d48a32f40bf449c9b75dabf5dba7478%26pid%3D100506%26rk%3D1%26rkt%3D1%26%26itm%3D312276912022&_trksid=p2045573.c100506.m3226)
